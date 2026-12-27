@@ -19,6 +19,12 @@ A coffee judgement layer for Muse: espresso machine and grinder selection, diali
 
 If this saves you a bad grinder purchase, a Star helps others find it.
 
+## Purpose
+
+This skill aims to improve the experience and quality of brewing coffee and to promote technical exchange among coffee enthusiasts.
+
+本技能旨在提高冲煮咖啡的经验和质量、促进技术交流。
+
 ## Copyright notice
 
 The knowledge base in this repository is an original summary distilled in our own words; it does not reproduce the original magazine text, articles, or images. BeanScene and all other trademarks, publication names, and source content remain the property of their respective owners and publishers. This project is not affiliated with or endorsed by them. If you are a rights holder and believe any content here infringes your rights, please contact us and we will remove the relevant content promptly upon notice.
