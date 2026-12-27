@@ -26,3 +26,19 @@ Dedicated to advancing coffee brewing craft and in-cup quality, and to fostering
 ## Copyright notice
 
 The knowledge base in this repository is an original summary distilled in our own words; it does not reproduce the original magazine text, articles, or images. BeanScene and all other trademarks, publication names, and source content remain the property of their respective owners and publishers. This project is not affiliated with or endorsed by them. If you are a rights holder and believe any content here infringes your rights, please contact us and we will remove the relevant content promptly upon notice.
+
+---
+
+## 中文说明
+
+20396 Coffee Muse：给 Muse 用的咖啡判断层——咖啡机与磨豆机选型、调参、选豆、奶咖口味，背后是澳洲咖啡行业杂志 BeanScene 58 期（2014–2026）逐期蒸馏的知识库，全部自己话总结。知识库中英文双语并存：中文 `BeanScene精华-YYYY.md`，英文 `BeanScene-highlights-YYYY.md`。
+
+**一句话安装：** 对你的 Muse 说「请安装 20396 Coffee（github.com/Q20396/20396-coffee），先备份，装好告诉我新增了什么。」
+
+### 宗旨
+
+致力于提升咖啡冲煮技艺与杯中品质，促进爱好者与从业者之间的技术交流。
+
+### 版权声明
+
+本仓库知识库为原创总结蒸馏、非原文复制，不转载杂志原文与图片。BeanScene 及其他商标、刊名与来源内容权利归原出版方及权利人所有，本项目与之无隶属或背书关系。如权利人认为侵权，联系后收到通知即删除相关内容。

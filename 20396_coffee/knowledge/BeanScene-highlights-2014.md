@@ -1,0 +1,2 @@
+# BeanScene Highlights 2014 (December issue, mixed in with the 2016 folder)
+Distilled in my own words. The early state of the industry: career paths, social media, origin experiences coming into Australia, preparations for the Melbourne coffee expo. Direct value for home milk coffee is low; it is mainly the backdrop of Australian coffee culture: freshness and quality management were the main thread at the time, and the principle of choosing fresh beans, sealing them, and turning over small quantities already held ten years ago.
