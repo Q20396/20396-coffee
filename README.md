@@ -1,4 +1,4 @@
-# 20396 Coffee Muse · 咖啡版
+# 20396 Coffee Muse
 
 A coffee judgement layer for Muse: espresso machine and grinder selection, dialing-in, bean choice and milk-drink taste — backed by a distilled knowledge base of 58 issues (2014–2026) of BeanScene, Australia's coffee industry magazine, summarised in our own words.
 
@@ -21,12 +21,8 @@ If this saves you a bad grinder purchase, a Star helps others find it.
 
 ## Purpose
 
-This skill aims to improve the experience and quality of brewing coffee and to promote technical exchange among coffee enthusiasts.
-
-本技能旨在提高冲煮咖啡的经验和质量、促进技术交流。
+Dedicated to advancing coffee brewing craft and in-cup quality, and to fostering technical exchange between enthusiasts and professionals.
 
 ## Copyright notice
 
 The knowledge base in this repository is an original summary distilled in our own words; it does not reproduce the original magazine text, articles, or images. BeanScene and all other trademarks, publication names, and source content remain the property of their respective owners and publishers. This project is not affiliated with or endorsed by them. If you are a rights holder and believe any content here infringes your rights, please contact us and we will remove the relevant content promptly upon notice.
-
-本仓库知识库为原创总结蒸馏，并非原文复制，不含杂志原文、文章或图片。BeanScene 及其他商标、刊名与来源内容权利归原出版方及权利人所有，本项目与之无隶属或背书关系。如权利人认为本仓库内容构成侵权，请联系我们，收到通知后即删除相关内容。
