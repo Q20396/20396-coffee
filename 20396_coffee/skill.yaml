@@ -1,0 +1,6 @@
+name: "20396_coffee"
+title: "20396 Coffee Muse · 咖啡版"
+description: "Coffee judgement layer for Muse: espresso machine and grinder selection, dialing-in parameters, bean choice, milk-drink taste, water quality, backed by a distilled BeanScene 2014-2026 knowledge base (58 issues, own-words summaries). Use whenever the user asks about coffee machines, grinders, burrs, espresso recipes, milk steaming, beans, roasters, or coffee gear buying decisions, even when they don't name the skill. Gives one first pick with reasons and a switch threshold, verifies specs and landed prices against official sources, and checks the knowledge base before answering trend or model-history questions."
+category: "Work and knowledge"
+include_in_prompt: true
+version: "v0.1.0-beta1"
